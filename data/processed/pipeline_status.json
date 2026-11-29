@@ -1,13 +1,32 @@
 {
   "pipeline": "hourly",
-  "started_at": "2026-11-29T07:43:09.390023+05:00",
+  "started_at": "2026-11-29T16:07:35.998147+05:00",
   "steps": {
     "ingestion": {
-      "status": "empty",
-      "rows_fetched": 0
+      "status": "ok",
+      "rows_fetched": 192
+    },
+    "features": {
+      "status": "ok",
+      "features_generated": 70,
+      "rows": 192
+    },
+    "inference": {
+      "status": "ok",
+      "current_aqi": 127.0,
+      "forecast_24h": 161.8,
+      "model_type": "per_horizon"
+    },
+    "alerts": {
+      "status": "ok",
+      "alerts": []
+    },
+    "quality": {
+      "status": "ok",
+      "issues": 0
     }
   },
-  "success": false,
+  "success": true,
   "backend": "local",
-  "completed_at": "2026-11-29T07:44:11.341461+05:00"
+  "completed_at": "2026-11-29T16:07:45.342939+05:00"
 }
