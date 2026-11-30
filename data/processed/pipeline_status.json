@@ -1,6 +1,6 @@
 {
   "pipeline": "hourly",
-  "started_at": "2026-11-30T06:40:10.716066+05:00",
+  "started_at": "2026-11-30T15:42:39.238093+05:00",
   "steps": {
     "ingestion": {
       "status": "empty",
@@ -9,5 +9,5 @@
   },
   "success": false,
   "backend": "local",
-  "completed_at": "2026-11-30T06:41:12.605351+05:00"
+  "completed_at": "2026-11-30T15:43:41.158066+05:00"
 }
