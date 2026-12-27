@@ -1,6 +1,6 @@
 {
   "pipeline": "hourly",
-  "started_at": "2026-12-27T04:11:15.007288+05:00",
+  "started_at": "2026-12-27T08:01:41.074009+05:00",
   "steps": {
     "ingestion": {
       "status": "ok",
@@ -14,7 +14,7 @@
     "inference": {
       "status": "ok",
       "current_aqi": 69.0,
-      "forecast_24h": 174.3,
+      "forecast_24h": 175.5,
       "model_type": "per_horizon"
     },
     "alerts": {
@@ -22,17 +22,17 @@
       "alerts": [
         {
           "type": "forecast_48h",
-          "aqi": 206.6,
+          "aqi": 210.0,
           "category": "Very Unhealthy",
           "horizon": "48h",
-          "timestamp": "2026-12-26T23:11:23.705740"
+          "timestamp": "2026-12-27T03:01:50.019391"
         },
         {
           "type": "forecast_72h",
-          "aqi": 306.9,
+          "aqi": 306.0,
           "category": "Hazardous",
           "horizon": "72h",
-          "timestamp": "2026-12-26T23:11:23.705740"
+          "timestamp": "2026-12-27T03:01:50.019391"
         }
       ]
     },
@@ -43,5 +43,5 @@
   },
   "success": true,
   "backend": "local",
-  "completed_at": "2026-12-27T04:11:23.762352+05:00"
+  "completed_at": "2026-12-27T08:01:50.095948+05:00"
 }
